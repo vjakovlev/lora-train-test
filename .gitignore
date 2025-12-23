@@ -1,0 +1,113 @@
+# =========================
+# Python basics
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb
+
+# =========================
+# Logs & temp
+# =========================
+logs/
+*.log
+tmp/
+cache/
+
+# =========================
+# PyTorch / Hugging Face
+# =========================
+.checkpoints/
+checkpoints/
+outputs/
+runs/                 # tensorboard
+wandb/
+mlruns/
+
+# Model weights (VERY IMPORTANT)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# HuggingFace cache
+.huggingface/
+hf_cache/
+~/.cache/huggingface/
+
+# =========================
+# LoRA / QLoRA artifacts
+# =========================
+lora_outputs/
+lora_checkpoints/
+adapter_model.bin
+adapter_model.safetensors
+adapter_config.json
+
+# QLoRA specific
+*.gguf
+*.ggml
+quantized/
+bnb_4bit/
+bnb_8bit/
+
+# =========================
+# Datasets
+# =========================
+data/
+datasets/
+*.jsonl
+*.parquet
+*.arrow
+*.csv
+*.tsv
+
+# =========================
+# CUDA / Triton
+# =========================
+*.cu
+*.cubin
+*.fatbin
+.triton/
+
+# =========================
+# Environment & secrets
+# =========================
+.env.*
+*.env
+secrets.yaml
+config.local.yaml
+
+# ====================
